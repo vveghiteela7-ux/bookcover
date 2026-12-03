@@ -1,0 +1,124 @@
+.spiral {
+    background-image: url("./SpiImages/spiral.png");
+    height: 900px;
+    width: 900px;
+    margin-left: 220px;
+    margin-top: 40px;
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    transform-origin: center center;
+    animation: spin 2s linear infinite;
+
+}
+
+.spiralTwo {
+    background-image: url("./SpiImages/spiral.png");
+    height: 900px;
+    width: 900px;
+    opacity: 70%;
+    margin-left: 220px;
+    margin-top: 40px;
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    transform-origin: center center;
+    animation: spin 4s linear infinite;
+
+}
+
+.spiralThree {
+    background-image: url("./SpiImages/spiral.png");
+    height: 900px;
+    width: 900px;
+    opacity: 70%;
+    margin-left: 220px;
+    margin-top: 40px;
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    transform-origin: center center;
+    animation: spin 8s linear infinite;
+
+}
+
+.poster {
+    background-color: blanchedalmond;
+    width: 700px;
+    height: 1000px;
+    margin-left: 40ch;
+    position: absolute;
+}
+
+
+@font-face {
+    font-family: "AktivMedium";
+    src: url("fonts/AktivGrotesk-Medium.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "AktivLight";
+    src: url("fonts/AktivGrotesk-Light.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: "AktivThin";
+    src: url("fonts/AktivGrotesk-Thin.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "AktivBold";
+    src: url("fonts/AktivGrotesk-Bold.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+h1 {
+    font-family: "AktivThin";
+    font-size: 75px;
+    margin-left: 344px;
+    color: black;
+    position: absolute;
+}
+
+h3 {
+    font-family: "AktivBold";
+    color: black;
+    position: absolute;
+    margin-left: 405px;
+    margin-top: 130px;
+}
+
+.issueTitle {
+    font-family: "AktivLight";
+    color: black;
+    position: absolute;
+    margin-left: 375px;
+    margin-top: 850px;
+
+}
+
+.issueNumber {
+    font-family: "AktivThin";
+    color: grey;
+    position: absolute;
+    font-size: 90px;
+    margin-left: 350px;
+    margin-top: 120px;
+}
